@@ -1,0 +1,9 @@
+import unittest
+
+if __name__ == '__main__':
+    suite = unittest.TestSuite()
+    suite.addTests(unittest.TestLoader().loadTestsFromModule(test_event_loop))
+    suite.addTests(unittest.TestLoader().loadTestsFromModule(test_connection_pool))
+    suite.addTests(unittest.TestLoader().loadTestsFromModule(test_task_queue))
+    runner = unittest.TextTestRunner(verbosity=2)
+    runner.run(suite)
